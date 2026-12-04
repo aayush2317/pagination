@@ -1,0 +1,36 @@
+.pagination{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+a{
+    padding: 8px 15px;
+    text-decoration: none;
+}
+.pagination a.active{
+    background-color: green;
+    border-radius: 8px;
+    font-weight: bolder;
+}
+.pagination a:hover:not(:active)
+{
+    background-color: hsl(0, 1%, 67%);
+    border-radius: 8px;
+    font-weight: bolder;
+}
+.cars{
+    padding: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.cars img{
+    width: 48%;
+    height: 55vh;
+    border: 2px solid;
+    border-radius: 3px;
+    padding: 8px;
+    object-fit: cover;
+    object-position: 50%;
+    box-sizing: border-box;
+}
